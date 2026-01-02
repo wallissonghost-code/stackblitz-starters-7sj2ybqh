@@ -1,0 +1,26 @@
+{
+      "name": "redbox-ai",
+      "version": "0.1.0",
+      "private": true,
+      "scripts": {
+            "dev": "next dev",
+            "build": "next build",
+            "start": "next start",
+            "lint": "next lint"
+      },
+      "dependencies": {
+            "@google/generative-ai": "latest",
+            "ai": "latest",
+            "next": "13.5.1",
+            "react": "^18.2.0",
+            "react-dom": "^18.2.0",
+            "react-split": "latest"
+      },
+      "devDependencies": {
+            "@types/node": "25.0.3",
+            "@types/react": "19.2.7",
+            "eslint": "8.49.0",
+            "eslint-config-next": "13.5.1",
+            "typescript": "5.2.2"
+      }
+}
